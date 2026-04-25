@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #f7faf4;
+  --color-surface-dim: #d3dcd3;
+  --color-surface-bright: #f7faf4;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f0f5ee;
+  --color-surface-container: #e9f0e8;
+  --color-surface-container-high: #e3eae2;
+  --color-surface-container-highest: #dce5db;
+  --color-on-surface: #2c342e;
+  --color-on-surface-variant: #59615a;
+  --color-inverse-surface: #0b0f0c;
+  --color-inverse-on-surface: #9a9e99;
+  --color-outline: #747d75;
+  --color-outline-variant: #abb4ac;
+  --color-surface-tint: #386948;
+  --color-primary: #386948;
+  --color-on-primary: #e8ffe9;
+  --color-primary-container: #b9efc5;
+  --color-on-primary-container: #2a5b3b;
+  --color-inverse-primary: #bef5ca;
+  --color-secondary: #665e53;
+  --color-on-secondary: #fff8f2;
+  --color-secondary-container: #ece1d3;
+  --color-on-secondary-container: #585146;
+  --color-tertiary: #745c27;
+  --color-on-tertiary: #fff8f1;
+  --color-tertiary-container: #fad998;
+  --color-on-tertiary-container: #614b18;
+  --color-error: #a83836;
+  --color-on-error: #fff7f6;
+  --color-error-container: #fa746f;
+  --color-on-error-container: #6e0a12;
+  --color-primary-fixed: #b9efc5;
+  --color-primary-fixed-dim: #abe1b7;
+  --color-on-primary-fixed: #15482a;
+  --color-on-primary-fixed-variant: #346544;
+  --color-secondary-fixed: #ece1d3;
+  --color-secondary-fixed-dim: #ded3c5;
+  --color-on-secondary-fixed: #453e34;
+  --color-on-secondary-fixed-variant: #625a50;
+  --color-tertiary-fixed: #fad998;
+  --color-tertiary-fixed-dim: #ebcb8b;
+  --color-on-tertiary-fixed: #4d3806;
+  --color-on-tertiary-fixed-variant: #6c5421;
+
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Newsreader', serif;
+  --font-headline: 'Newsreader', serif;
+  --font-body: 'Public Sans', sans-serif;
+  --font-label: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+}
+
+/* Custom scrollbar to match editorial feel */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-outline-variant); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-outline); }
+
